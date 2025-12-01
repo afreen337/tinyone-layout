@@ -1,0 +1,40 @@
+.text-right{
+    text-align: right;
+}
+.text-centre{
+    text-align: center;
+}
+.container{
+    width: 1180px;
+    margin: 0 auto;
+}
+.row{
+    clear: both;
+    display: table;
+    width: 100%;
+}
+[class^="col"]{
+    float: left;
+    padding: 0 15px;
+}
+.col-3{
+    width: calc((100% * 3) / 12);
+}
+.col-9{
+    width:calc((100% * 9) / 12);
+}
+.col-4{
+    width: calc((100% * 4) / 12);
+}
+.col-5{
+    width: ((100% * 5) / 12);
+}
+.col-10{
+    width:calc((100% * 10) / 12);
+}
+.offset-1{
+    margin-left: ((100 * 1) / 12);
+}
+.offset-2{
+    margin-left: ((100 * 2) / 12);
+}

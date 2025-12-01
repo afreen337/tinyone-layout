@@ -1,0 +1,173 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+
+
+.header{
+    margin-bottom: 60px;
+}
+.mainImage{
+    padding: 60px 0 120px;
+    background-color: darksalmon;
+}
+.navbar ul li .active{
+	font-weight: 300;
+}
+ul{
+    list-style: none;
+}
+
+.mainImage a:link, a:visited{
+    text-decoration: none;
+    display: inline-block;
+    color: #010101;
+    padding: 10px;
+    font-size: 25px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+.navbar ul li{
+    display: inline-block;
+    margin-right: 20px;  
+}
+
+.inspiration{
+    margin-top:75px;
+}
+
+.pri-heading{
+    font-size:32px;
+	font-weight:bold;
+	color:black;
+	margin-bottom:25px;
+}
+.sec-heading{
+    font-size: 20px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: 25px;
+}
+.para{
+    font-size: 16px;
+    font-weight: 400;
+    color:black;
+    margin-bottom: 35px;
+}
+.icon ul li{
+    display: inline-block;
+    margin-right: 35px;
+}
+ul li a i:hover,
+ul li a i:active,
+ul li a i:focus{
+   transition: 0.4s all linear;
+     transform: perspective(200px) rotatey(180deg);    
+    
+}
+.mainImage .ipad{
+	margin-left: 15%;
+}
+.icon ul li a i{
+    color: #010101;
+	font-size: 42px;
+}
+ /* header section end */
+/* feature section start */
+.featureSection{
+	padding: 120px 0 75px;
+	
+}
+.featureSection .t-features{
+	margin-bottom: 65px;
+}
+.featureSection .thumbnail{
+	margin-bottom: 90px;
+}
+.featureSection .thumbnail i{
+	font-size: 50px;
+	font-weight: 400;
+	color: #010101;
+}
+.featureSection .thumbnail-info .pri-heading {
+	font-size: 22px;
+	font-weight: 400;
+	color: black;
+	text-transform: capitalize;
+	margin-bottom: 15px;
+}
+.featureSection .thumbnail-info p{
+	font-size: 16px;
+	font-weight: 400;
+	color: #898989;
+}
+
+/* contact - section */
+
+.contact-section{
+	padding: 95px 0 135px;
+	background-color: #010101;
+	
+}
+.contact-section .contact-info h2{
+	color:  darksalmon;
+	font-weight: 400;
+	
+}
+.contact-section .contact-info h3{
+	color: #898989;	
+	font-family: "Open Sans", sans-serif;
+}
+.contact-section .contact-email{
+	padding-left: 25px;
+	height: 50px;
+	width: calc(100% - 160px);
+	outline: none;
+	border-radius: 5px;
+}
+.contact-section .form-group{
+	margin-bottom: 80px;
+}
+.contact-section .submit-btn{
+	height: 50px;
+	width: 125px;
+	background-color: darksalmon;
+	border-radius: 5px;
+	font-size: 16px;
+	font-weight: bold;
+	color: #010101;
+	cursor: pointer;
+	text-transform: uppercase;
+}
+.contact-section .contact-email::placeholder{
+	font-size: 16px;
+	color:  darksalmon;
+}
+.contact-section .footer-icons{
+	margin-bottom: 130px;
+}
+.contact-section .footer-icons li{
+	display: inline-block;
+	margin-left: 30px;
+}
+.contact-section .footer-icons a i{
+	color:  darksalmon;
+	font-size: 42px;
+	
+}
+.contact-section .footer-list a{
+	color: #fff;
+	text-transform: capitalize;
+	font-size: 16px;
+	font-weight: 400;
+    text-decoration: none;
+	
+}
+.contact-section address li{
+	font-style: normal;
+	
+}
